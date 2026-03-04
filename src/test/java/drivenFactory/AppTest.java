@@ -2,8 +2,6 @@ package drivenFactory;
 
 import java.security.PublicKey;
 
-import org.junit.jupiter.api.Test;
-
 import ERP.Pages.Customerspage;
 import ERP.Pages.SuppliersPage;
 
