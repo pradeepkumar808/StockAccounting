@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T17:08:48 IST" name="Default suite" finished-at="2026-03-04T17:11:02 IST" duration-ms="133970">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T17:08:48 IST" name="Default test" finished-at="2026-03-04T17:11:02 IST" duration-ms="133970">
+      <class name="drivenFactory.AppTest">
+        <test-method is-config="true" signature="setUpReport()[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:08:48 IST" name="setUpReport" finished-at="2026-03-04T17:08:48 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpReport -->
+        <test-method is-config="true" signature="setupBrowser(org.testng.ITestResult)[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:08:48 IST" name="setupBrowser" finished-at="2026-03-04T17:08:55 IST" duration-ms="7254" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=AppTest.StartSupplier()[pri:0, instance:drivenFactory.AppTest@15de0b3c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBrowser -->
+        <test-method signature="StartSupplier()[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:08:55 IST" name="StartSupplier" finished-at="2026-03-04T17:10:10 IST" duration-ms="75398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartSupplier -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:10:10 IST" name="tearDown" finished-at="2026-03-04T17:10:11 IST" duration-ms="313" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=StartSupplier status=SUCCESS method=AppTest.StartSupplier()[pri:0, instance:drivenFactory.AppTest@15de0b3c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setupBrowser(org.testng.ITestResult)[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:10:11 IST" name="setupBrowser" finished-at="2026-03-04T17:10:14 IST" duration-ms="3627" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=AppTest.startCustomer()[pri:1, instance:drivenFactory.AppTest@15de0b3c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBrowser -->
+        <test-method signature="startCustomer()[pri:1, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:10:14 IST" name="startCustomer" finished-at="2026-03-04T17:11:02 IST" duration-ms="47098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startCustomer -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:11:02 IST" name="tearDown" finished-at="2026-03-04T17:11:02 IST" duration-ms="235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=startCustomer status=SUCCESS method=AppTest.startCustomer()[pri:1, instance:drivenFactory.AppTest@15de0b3c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:drivenFactory.AppTest@15de0b3c]" started-at="2026-03-04T17:11:02 IST" name="flushReport" finished-at="2026-03-04T17:11:02 IST" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- drivenFactory.AppTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
